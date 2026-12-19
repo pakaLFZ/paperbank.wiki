@@ -1,8 +1,10 @@
+![Settings, Zotero and Mendeley](https://github.com/pakaLFZ/paperbank/raw/main/docs/images/zotero-settings.png)
+
 paperbank reads a Zotero library and writes one, so moving either way keeps your papers, highlights, comments, drawings and notes.
 
 ## Import from Zotero
 
-In the app: **Settings, Zotero, Import from Zotero**. Leave the folder empty for `~/Zotero`, or give Zotero's data directory (Zotero, Settings, Advanced, Files and Folders). A progress bar follows it: reading the Zotero library, filing papers, placing marks and notes.
+In the app: **Settings, Zotero and Mendeley, Import from Zotero**. Leave the folder empty for `~/Zotero`, or give Zotero's data directory (Zotero, Settings, Advanced, Files and Folders). A progress bar follows it: reading the Zotero library, filing papers, placing marks and notes.
 
 From a shell or an agent:
 
@@ -25,9 +27,19 @@ paperbank zotero import [--from ~/Zotero] [--linked-base <Zotero's base director
 
 Zotero is only read: its database is copied and the copy is read, so Zotero may stay open. Importing again adds nothing twice. Imported papers are not analysed; run `paperbank analyse --pending` for that.
 
+## From Mendeley
+
+Mendeley keeps its local library encrypted (since Mendeley Desktop 1.19), so it comes through Zotero, whose own importer brings Mendeley's papers, PDFs, highlights and notes:
+
+1. Let Mendeley Reference Manager finish syncing.
+2. In Zotero, choose **File, Import..., Mendeley Reference Manager (online import)**, and sign in to Mendeley.
+3. In paperbank, **Settings, Zotero and Mendeley, Import from Zotero** (or `paperbank zotero import`).
+
+Settings has a prompt that walks an agent through it; the agent asks you to do step 2, since it needs your Mendeley login. Zotero's guide: https://www.zotero.org/support/kb/mendeley_import
+
 ## Export to Zotero
 
-In the app: **Settings, Zotero, Export library**, then **Download zip**. From a shell or an agent:
+In the app: **Settings, Zotero and Mendeley, Export library**, then **Download zip**. From a shell or an agent:
 
 ```
 paperbank zotero export --out paperbank-for-zotero.zip [<id>...]   # all papers when no id is given
@@ -37,6 +49,6 @@ Unzip it, then in Zotero choose **File, Import...**, pick `paperbank.ris`, and c
 
 ## For agents
 
-The MCP tools `zotero_import` (`folder`) and `zotero_export` (`out`, `ids`) do the same. Settings, Zotero, Ask your agent has a prompt for each, ready to copy.
+The MCP tools `zotero_import` (`folder`) and `zotero_export` (`out`, `ids`) do the same. Settings, Zotero and Mendeley, Ask your agent has a prompt each for import, Mendeley and export, ready to copy.
 
 What it must do: [spec/app/zotero.md](https://github.com/pakaLFZ/paperbank/blob/main/spec/app/zotero.md).

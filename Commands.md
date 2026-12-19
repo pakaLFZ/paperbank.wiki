@@ -21,6 +21,7 @@ paperbank reindex [--full]
 paperbank backup --to <dir>
 paperbank zotero import [--from ~/Zotero] [--linked-base DIR]   # a Zotero library's PDFs, marks and notes (see Zotero)
 paperbank zotero export --out FILE.zip [<id>...]                 # papers with their marks and notes, for Zotero
+paperbank update [--restart]                                      # this paperbank to the newest on GitHub; --restart restarts the reader
 paperbank doctor
 paperbank serve [--port 8890] [--ensure]
 paperbank schema analysis|record|envelope|query|policy

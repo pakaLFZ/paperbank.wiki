@@ -32,3 +32,7 @@ The devices are kept in `connection.json` in the app's config folder (`%APPDATA%
 A file in the older form `{"cloud": {...}, "local": {...}}` is read as these two devices. An ssh host needs paperbank on the login shell's `PATH` and its host key in `~/.ssh/known_hosts` (the app's setup guide can add it); a folder on this computer needs `pip install "paperbank[pymupdf,cite]"`.
 
 - What it must do: [spec/app/desktop.md](https://github.com/pakaLFZ/paperbank/blob/main/spec/app/desktop.md), [spec/app/settings.md](https://github.com/pakaLFZ/paperbank/blob/main/spec/app/settings.md).
+
+### The host's paperbank updates itself
+
+When the paperbank on an ssh host is older than the app's pages need, the app updates it before showing the library ("updating paperbank"): a git checkout installed with `pip install <dir>` is fast-forwarded to GitHub's main and installed again, an editable install is left alone, anything else is upgraded from GitHub; then the host's reader is restarted. A checkout with commits GitHub lacks is refused, never reset. `paperbank update --restart` on the host does the same by hand.
