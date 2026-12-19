@@ -29,9 +29,13 @@ The devices are kept in `connection.json` in the app's config folder (`%APPDATA%
 }
 ```
 
-A file in the older form `{"cloud": {...}, "local": {...}}` is read as these two devices. An ssh host needs paperbank on the login shell's `PATH` and its host key in `~/.ssh/known_hosts` (the app's setup guide can add it); a folder on this computer needs `pip install "paperbank[pymupdf,cite]"`.
+A file in the older form `{"cloud": {...}, "local": {...}}` is read as these two devices. An ssh host needs paperbank on the login shell's `PATH` and its host key in `~/.ssh/known_hosts` (the app's setup guide can add it); a folder on this computer needs nothing: the app sets up its own paperbank on first launch.
 
 - What it must do: [spec/app/desktop.md](https://github.com/pakaLFZ/paperbank/blob/main/spec/app/desktop.md), [spec/app/settings.md](https://github.com/pakaLFZ/paperbank/blob/main/spec/app/settings.md).
+
+### Nothing else to install
+
+A folder on this computer whose paperbank program is left at `paperbank` runs the app's own paperbank. On first launch the app downloads `uv` (a Python installer) into its own folder, makes a Python 3.12 environment there and installs `paperbank[pymupdf,cite]` from the GitHub source of its own version: about 20 seconds and 360 MB, once. When the app is updated, its paperbank follows at the next launch. Nothing outside the app's folder is touched. To use a paperbank you installed yourself, give that program's full path in Settings, Devices.
 
 ### The host's paperbank updates itself
 
