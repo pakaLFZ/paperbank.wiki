@@ -9,3 +9,5 @@ paperbank mcp                             # the same as MCP tools on stdin/stdou
 ```
 
 An agent starts at [AGENTS.md](https://github.com/pakaLFZ/paperbank/blob/main/AGENTS.md) and the skill [skills/paperbank/SKILL.md](https://github.com/pakaLFZ/paperbank/blob/main/skills/paperbank/SKILL.md).
+
+The user's Zotero library comes in with `paperbank zotero import`, and goes out with `paperbank zotero export --out FILE.zip`; as MCP tools, `zotero_import` and `zotero_export`. See [Zotero](Zotero).

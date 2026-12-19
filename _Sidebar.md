@@ -7,6 +7,7 @@
 - [Ingest](Ingest)
 - [Commands](Commands)
 - [Reader](Reader)
+- [Zotero](Zotero)
 - [OpenAlex and requests](OpenAlex-and-Requests)
 - [Opening from a remote machine](Opening-From-a-Remote-Machine)
 - [Analysis](Analysis)

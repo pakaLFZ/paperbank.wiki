@@ -23,6 +23,7 @@ What a paper, a note or a citation is, is the same in all three, because the app
 | [Ingest](Ingest) | What ingest decides for each PDF, the citation record, documents without a DOI, fixing a wrong DOI |
 | [Commands](Commands) | Every command and the JSON envelope |
 | [Reader](Reader) | The Library, the reader and the Notes page; marks, comments, keys, Settings |
+| [Zotero](Zotero) | Import a Zotero library with its marks and notes; export papers for Zotero |
 | [OpenAlex and requests](OpenAlex-and-Requests) | Searching outside the library, and keeping lists of papers to fetch |
 | [Opening from a remote machine](Opening-From-a-Remote-Machine) | `paperbank connect`, `paperbank open` through VS Code or your ssh session |
 | [Analysis](Analysis) | The per-paper analysis and how code verifies it |

@@ -19,6 +19,8 @@ paperbank review resolve <id> --no-doi --title T [--author A ...] --year Y [--ki
 paperbank link-si <si-id> <parent-id>
 paperbank reindex [--full]
 paperbank backup --to <dir>
+paperbank zotero import [--from ~/Zotero] [--linked-base DIR]   # a Zotero library's PDFs, marks and notes (see Zotero)
+paperbank zotero export --out FILE.zip [<id>...]                 # papers with their marks and notes, for Zotero
 paperbank doctor
 paperbank serve [--port 8890] [--ensure]
 paperbank schema analysis|record|envelope|query|policy
