@@ -42,6 +42,13 @@ A dropped PDF whose DOI is not found is filed without one, titled by its PDF tit
 Chicago, MLA, IEEE, Vancouver, AMA, Nature, Science, Cell, ACS, RSC, Angewandte, APS, AIP, Elsevier, Springer), each
 shown on one built-in paper ("Attention is all you need", Vaswani et al. 2017); `paperbank cite --as text --style <key>` takes the same keys (`src/paperbank/citestyles.py`).
 
+The Topics page shows the library as a mind map, an outline or folders. Papers are sorted by topic automatically, and the map is
+edited where it stands: point at a folder or a paper for its menu button (or right-click it) to rename (F2), move or remove it or
+to make a folder inside; drag it onto a folder, or onto Library; New folder stands beside Fit. Every edit offers Undo, and Ctrl+Z
+takes edits back one after another. Changing an automatic folder makes it your own; the rest stays automatic. Removing a folder
+deletes no paper: its papers go to the folder above, and from a top folder back to the automatic sorting. A row of the Library
+offers File in a folder. An agent does the same with `paperbank folder` ([For AI agents](For-AI-Agents)).
+
 Agents read and answer notes from the command line; the reader shows their replies at once:
 
 ```
