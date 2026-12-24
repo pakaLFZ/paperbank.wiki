@@ -26,4 +26,17 @@ paperbank folder unfile 3fa9c1                         # back to the automatic s
 
 `apply` files the whole tree or, when an id is wrong, nothing. `--replace` drops every earlier filing first. As MCP tools: `folder_list`, `folder_file`, `folder_apply`.
 
+The Links page of Topics draws which library papers cite each other. The links are found by code, in the registry's reference lists and in the papers' text; an agent reads them, adds its own and hides wrong ones:
+
+```
+paperbank links list 3fa9c1                              # one paper's links; without an id all of them, the clusters, and the papers linked to none
+paperbank links missing --limit 20                       # works the library cites and does not hold, the most cited first
+paperbank links add 3fa9c1 77be02 --label 'same method'  # from cites, or builds on, to; also labels a link that was found
+paperbank links remove 3fa9c1 77be02                     # takes a hand-made link away, hides a found one; links restore brings it back
+paperbank links place 3fa9c1 0 120                       # put a paper on the map (0 0 is the middle); links free lets it move again
+paperbank links apply @edit.json                         # many at once: {"link": [{"from", "to", "label"}], "cut": [], "clear": [], "place": {"<id>": [0, 120]}}
+```
+
+Each link says how it was found: `list`, `text` (with the page) or `hand`. Every edit answers with `undo`, itself an edit for `links apply`. As MCP tools: `links_list`, `links_missing`, `links_add`, `links_apply`.
+
 The user's Zotero library comes in with `paperbank zotero import`, and goes out with `paperbank zotero export --out FILE.zip`; as MCP tools, `zotero_import` and `zotero_export`. See [Zotero](Zotero).

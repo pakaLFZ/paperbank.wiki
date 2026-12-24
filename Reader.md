@@ -49,6 +49,18 @@ takes edits back one after another. Changing an automatic folder makes it your o
 deletes no paper: its papers go to the folder above, and from a top folder back to the automatic sorting. A row of the Library
 offers File in a folder. An agent does the same with `paperbank folder` ([For AI agents](For-AI-Agents)).
 
+Links, beside Map, is a page of its own: every paper that cites another of your papers, or is cited by one, as a living graph. Links
+are found without the network, in the reference lists filed with the papers and in the papers' own text. Papers that link among
+themselves are coloured and named as clusters. Click a paper for what it cites and what cites it; double-click opens it; drag it and
+it stays where you put it. The wheel zooms, a right-drag or Space and a left-drag pans; on a trackpad two fingers pan and a pinch
+zooms. The sliders button holds the options: arrows, curved lines, order by year, size by citations, orphans (papers without links),
+colour by clusters or folders, link length, longest link and the other forces.
+
+A paper's panel joins it to another by hand (Link to...), and each link's menu labels it, removes it or shows the page that cites it;
+every edit offers Undo. Under the links, and by the button in the top right corner when no paper is selected, stands Not in your
+library: the works your papers cite most that you do not hold. Each opens at its publisher; save the PDF, press Add paper, and it
+joins the map.
+
 Agents read and answer notes from the command line; the reader shows their replies at once:
 
 ```

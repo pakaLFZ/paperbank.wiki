@@ -14,6 +14,9 @@ paperbank tags list | add <id> <tag> | remove <id> <tag> | promote [--apply]
 paperbank topics                                # the library as the Topics page shows it
 paperbank folder list | make PATH | file PATH <id>... | unfile <id>... | rename PATH NEW | remove PATH | apply TREE [--replace]
                                                 # your own topic folders (see For AI agents)
+paperbank links list [<id>] | missing [<id>] [--limit N] | add <from> <to> [--label WHY] | remove <from> <to> | restore <from> <to>
+paperbank links place <id> <x> <y> | free <id> | apply EDIT
+                                                # which library papers cite each other, and links of your own (see For AI agents)
 paperbank analyse <id>... | --pending | --stale | --parked  [--jobs 16]
 paperbank review list | resolve <id> --doi <doi> | discard <id> --confirm | reopen <library id>
 paperbank review resolve <id> --supplement-of <library id>   # file a review item as a supplement of that article
